@@ -1,0 +1,6 @@
+trame: # Default app under /index.html
+  app: vub_training_slicer
+vub_training_rca: # /vub_training.html
+  app: vub_training_rca
+vub_training_slicer: # /vub_training.html
+  app: vub_training_slicer
