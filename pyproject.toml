@@ -5,12 +5,7 @@ description = "Example trame application for VUB training"
 authors = [
     {name = "Kitware SAS"},
 ]
-dependencies = [
-    "trame>=3.12",
-    "trame-vuetify==3.2.1",
-    "trame-slicer==1.8.0",
-    "vtk==9.4.0"
-]
+dependencies = []
 requires-python = ">=3.9"
 readme = "README.md"
 license = {text = "Apache Software License"}
