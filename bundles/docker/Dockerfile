@@ -1,4 +1,4 @@
-FROM kitware/trame:uv-glvnd
+FROM --platform=x86_64 kitware/trame:uv-glvnd
 
 # trame-slicer MRML wheels needs python 3.10
 ENV PYTHON_VERSION=3.10
